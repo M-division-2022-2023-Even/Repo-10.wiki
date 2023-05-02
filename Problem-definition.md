@@ -1,6 +1,6 @@
 # Need Statment
 Morning Alarm.
-# Question And Answers
+# 1.1 Question And Answers
 |SI.No|Questions|Answers|Objectives|Constraints|Functions|
 |---|-----|----|-----|-----|-----|
 |1|What should be colour of clock?(black/white/blue/green)|black|-|YES|-|
@@ -21,7 +21,17 @@ Morning Alarm.
 |16|indicator of battery level||-|-|YES|
 |17|What type of option do you need to stop the alarm?(solve puzzle/sing song/answer the questions/stand up the floor mat)|stand up on the floor mat|-|-|YES|
 |18|Do you need vibration while ringing?|yes|-|-|YES|
-|19|Type of alarm tone?(melody/irritative)|irritative|-|YES|-|
+|19|Type of alarm tone?(melody/irritative)|irritative|-|YES|-| 
+
+
+# 1.2 Basic Survey and Requirements
+
+|SI.No|Observation from Survey|Requirements|
+|----|-----|------|
+|1|main function\feature|should wake up person from sleep|
+|2|product production cost|should be of minimum budget|
+|3|operation|user friendly i.e., easy to use|
+|4|
 
 
 
