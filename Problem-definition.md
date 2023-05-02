@@ -20,3 +20,5 @@
 |18|Do you need vibration while ringing?|yes|-|-|YES|
 |19|Type of alarm tone?(melody/irritative)|irritative|-|YES|-|
 
+
+
