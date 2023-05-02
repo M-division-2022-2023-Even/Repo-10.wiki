@@ -1,13 +1,4 @@
-|SI.No|components or parts used|Mechanism or working principle|links or reference|
-|-----|------|------|--------|
-|1|Arduino UNO|
-|2|28 pin IC Base|
-|3|16mhz Crystal|
-|4|DS3231 RTC Module|
-|5|Pushbutton Switch|
-|6|3.7V Lithium Battery|
-|7|TP4056 Module|
-|8|XL6009 Module|
-|9|Push Knob|
-|10|10K Resistor, 1.5K Ohm Resistor, 1K Ohm Resistor|
-|11|Female header pins |
+|SI.No|Type of alarm|Components/Parts used|Mechanism/working principle|reference link|
+|-----|--------|----------|-------|-------|
+|1|Digital alarm|Arduino UNO, 28 pin IC Base, 16mhz Crystal, DS3231 RTC Module, Pushbutton Switch, 3.7V Lithium Battery, TP4056 Module, XL6009 Module, Push Knob, 10K Resistor, 1.5K Ohm Resistor, 1K Ohm Resistor,Female header pins|The digital malarm first produce the oscillations and these oscillations are translated to digital display.In a digital alarm clock, rather than powering the gears of a clock, the electrical pulse is processed by a series of electronic components.A microchip converts the binary numbers into seconds, minutes, and hours. _**FOR MORE INFORMATION VISIT**_ : https://bigtimeclocks.biz/blogs/news/understanding-how-digital-clocks-work|https://youtu.be/lhCYPmykNNM|
+|2|Analog alarm clock|T-shape handle, back plate, time mainspring gear, alarm spring gear, case, leg,  knob on bell, bell pillar, bell connecting rod,  bell,  base,  clock panel,  front cover, alarm spring,  oscillation wheel, time setting gear, alarm mechanism axle, hands(minute, seconds, hour hands), wheel(minute, seconds, hour wheel), etc. |Inside the analog alarm clock are a series of gears, powered by battery or wall electricity. These gears move the hands of the clock about, using an oscillating wheel to keep the time consistent. On the alarm clock will be an extra hand, typically shorter than the hour hand of the clock. **There are three types of movement:** _**1. Quartz**_ – the movement causes the second hand to move (traditionally in individual ticks but no necessarily today). Powered by a battery._ **2. Mechanical**_ – the movement will cause the second hand to move in a smooth sweeping motion. The watch requires manual winding to operate. _**3. Automatic**_ – kinetic energy from the wearer's wrist is transferred automatically to drive the mechanism inside the watch.|http://www-personal.umich.edu/~yuqingz/report/me588_2012f.pdf|
