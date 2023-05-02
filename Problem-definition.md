@@ -31,7 +31,43 @@ Morning Alarm.
 |1|main function\feature|should wake up person from sleep|
 |2|product production cost|should be of minimum budget|
 |3|operation|user friendly i.e., easy to use|
-|4|
+|4|Portability|Easy to move ,install and store|
+
+# 1.3 Identify Client objectives
+Step 1:prepare the list of design objectives
+|SI.No|Objectives|
+|----|-----|
+|1|user friendly|
+|2|Portable|
+|3|cost effictive|
+|4|volume or vibration|
+
+# 1.4 Identify constraints
+|SI.No|Constraints|
+|-----|------|
+|1|dimension should not exceed 1 cc.ft|
+|2|cost should be less than 1000|
+|3|colour of alarm clock|
+|4|Alarm clock should be digital|
+|5|Power supply by charging|
+|6|the alarm should be static|
+|7|type of alarm tone|
+
+## Problem definition 1.2:
+Design a static digital morning alarm of black color. The alarm should be user friendly, portable, and the self life should be high. The dimension of the alarm should not exceed 1cc.ft. The mode of power supply to the alarm should be by the means of charging. The volume of the alarm should be maximum. 
+
+# 1.5 Establish Functions
+step 1:Prepare a list of design functions.
+|SI.No|Functions|
+|----|----|
+|1|Charging level indicator|
+|2|display of calendar|
+|3|snooze button|
+|4|Temperature display|
+|5|Option/button to set time/date|
+|6|light on the display|
+|7|option to stop alarm|
+|8|the volume of the tone must increase after some time| 
 
 
 
