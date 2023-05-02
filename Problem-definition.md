@@ -1,3 +1,6 @@
+# Need Statment
+Morning Alarm.
+# Question And Answers
 |SI.No|Questions|Answers|Objectives|Constraints|Functions|
 |---|-----|----|-----|-----|-----|
 |1|What should be colour of clock?(black/white/blue/green)|black|-|YES|-|
