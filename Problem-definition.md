@@ -57,7 +57,7 @@ The design of the alarm should look good and it should be user friendly i.e., ea
 |7|type of alarm tone|
 
 ## Problem definition 1.2:
-Design a static digital morning alarm of black color. The alarm should be user friendly, portable, and the self life should be high. The dimension of the alarm should not exceed 1cc.ft. The mode of power supply to the alarm should be by the means of charging. The volume of the alarm should be maximum. 
+Design a static digital morning alarm of black color. The alarm should be portable, and the self life should be high. The dimension of the alarm should not exceed 1cc.ft. The mode of power supply to the alarm should be by the means of charging.  
 
 # 1.5 Establish Functions
 step 1:Prepare a list of design functions.
@@ -73,10 +73,10 @@ step 1:Prepare a list of design functions.
 |8|the volume of the tone must increase after some time| 
 
 ## Problem definition 1.3:
-The design should display the battery level, calendar, temperature. There should be option/button to set the alarm, reset, set date and day. The volume of alarm tone should increase after some time. there should be light in display. The design must have option to stop alarm and should have snooze button.
+The design should display the battery level, calendar, temperature. There should be option/button to set the alarm, reset, set date and day. The volume of alarm tone should increase after some time. there should be light in display. The design must have option to stop alarm and should have snooze.
 
 # Problem Definition:
-Digital morning alarm and the colour should be black and alarm must have the optimum volume. Alarm shoud include temperature, date, day, i.e., calender. The sound of the alarm should be loud and the alarm tone should repeat after 5 mintues and after some time the volume of the alarm tone should increase. the body of alarm should be made from metallic material and the size of the alarm should be less than 1ft(15cm X 8cm) and the cost of alarm must not exceed Rs.1000.The mode of power supply should be charging and there should be indictor of charging.The pattern of the time should be 12 hrs pattern. There should be the option to stop the alarm by means of solving the puzzle or by drinking a glass of water or by hitting the alarm or by standing up on the floor mat or by answering the questions etc.
+The design of the alarm should look good and it should be user friendly i.e., easy to use. The design should have less weight and small size and portable. The alarm should be cost effective and alarm must have the loud sound. Design a static digital morning alarm of black color. The alarm should be portable, and the self life should be high. The dimension of the alarm should not exceed 1cc.ft. The mode of power supply to the alarm should be by the means of charging. The design should display the battery level, calendar, temperature. There should be option to set the alarm, reset, set date and day. The volume of alarm tone should increase after some time. there should be light in display. The design must have option to stop alarm and should have option to snooze.
 
 
 
