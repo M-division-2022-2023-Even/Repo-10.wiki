@@ -5,21 +5,21 @@ Morning Alarm.
 |---|-----|----|-----|-----|-----|
 |1|What should be colour of clock?(black/white/blue/green)|black|-|YES|-|
 |2|What should be size of clock?|Less than 1 feet|-|YES|-|
-|3|How should be sound volume?|optimum|YES|-|-|
+|3|How should be volume of the alarm tone?|optimum|YES|-|-|
 |4|What kind of alarm do you want?(analog/digital)|Digital|-|YES|-|
 |5|How many times tone should repeat?|5|-|-|YES|
 |6|What type of material you want?|Metallic|YES|-|-|
-|7|What time pattern will it have?(12hrs/24hrs)|12 hrs|YES|-|-|
+|7|What time pattern will it have?(12hrs/24hrs)|12 hrs|-|Yes|-|
 |8|Do you need light in display?|yes|-|-|YES|
 |9|What should be the cost of alarm?|less than 1000|-|YES|-|
 |10|Do you need calender display in alarm?|Yes|-|-|YES|
 |11|Which type of power supply needed?(charging/battery)|Charging|-|YES|-|
-|12|After how much seconds volume of tone should increase?|30 seconds|-|-|YES|
-|13|Button to set the time||-|-|YES|
+|12|Do you want to increase in the volume of alarm tone after some time?|30 seconds|-|-|YES|
+|13|option to set the time||-|-|YES|
 |14|After what time the alarm should ring again ? (snooze)|5 min|-|YES|-|
 |15|what should be the design of the alarm? (static/moving)|Static|-|-|YES|
 |16|indicator of battery level||-|-|YES|
-|17|What type of option do you need to stop the alarm?(solve puzzle/sing song/answer the questions/stand up the floor mat)|stand up on the floor mat|-|-|YES|
+|17|What type of option do you need to stop the alarm?(solve puzzle/sing song/answer the questions/stand up the floor mat)|solve the puzzle|-|-|YES|
 |18|Do you need vibration while ringing?|yes|-|-|YES|
 |19|Type of alarm tone?(melody/irritative)|irritative|-|YES|-| 
 
@@ -65,18 +65,20 @@ step 1:Prepare a list of design functions.
 |----|----|
 |1|Charging level indicator|
 |2|display of calendar|
-|3|snooze button|
+|3|snooze option|
 |4|Temperature display|
-|5|Option/button to set time/date|
+|5|Option to set time/date|
 |6|light in the display|
 |7|option to stop alarm|
 |8|the volume of the tone must increase after some time| 
+|9|stop the alarm by solving the puzzle|
 
 ## Problem definition 1.3:
-The design should display the battery level, calendar, temperature. There should be option/button to set the alarm, reset, set date and day. The volume of alarm tone should increase after some time. there should be light in display. The design must have option to stop alarm and should have snooze.
+The design should display the battery level, calendar, temperature. There should be option/button to set the alarm, reset, set date and day. The volume of alarm tone should increase after some time. there should be light in display. The design must have option to stop alarm and should have snooze. The alarm should stop after solving the puzzle.
 
 # Problem Definition:
-The design of the alarm should look good and it should be user friendly i.e., easy to use. The design should have less weight and small size and portable. The alarm should be cost effective and alarm must have the loud sound. Design a static digital morning alarm of black color. The alarm should be portable, and the self life should be high. The dimension of the alarm should not exceed 1cc.ft. The mode of power supply to the alarm should be by the means of charging. The design should display the battery level, calendar, temperature. There should be option to set the alarm, reset, set date and day. The volume of alarm tone should increase after some time. there should be light in display. The design must have option to stop alarm and should have option to snooze.
+The design of the alarm should look good and it should be user friendly i.e., easy to use. The design should have less weight and small size and portable. The alarm should be cost effective and alarm must have the loud sound. Design a static digital morning alarm of black color. The alarm should be portable, and the self life should be high. The dimension of the alarm should not exceed 1cc.ft. The mode of power supply to the alarm should be by the means of charging. The design should display the battery level, calendar, temperature. There should be option to set the alarm, reset, set date and day. The volume of alarm tone should increase after some time. there should be light in display. The design must have option to stop alarm and should have option to snooze. The alarm should stop after solving the puzzle.
+
 
 
 
