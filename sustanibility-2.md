@@ -1,7 +1,4 @@
-<html>
-<body>
-<!--StartFragment-->
-## 
+## SUSTAINIBILITY MODULE(VIRGIN)
 Sl.no | Consumable | length | breadth | Thickness | Volume | Weight | Quantity | Total Volume | Total Weight | Unit embedded energy | Total embedded energy
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 1 | Foam Sheet 1 | 0.2 | o.19 | 0.010 | 0.00038 | 0.0235 | 1 | 0.00038 | 0.0235 | 85 | 1.9975
@@ -11,13 +8,7 @@ Sl.no | Consumable | length | breadth | Thickness | Volume | Weight | Quantity |
 5 | L clamp |   |   |   |   | 0.007 | 4 |   | 0.028 | 153 | 4.284
 5 |   |   |   |   |   |   |   |   |   |   | Total=15.116
 
-<!--EndFragment-->
-</body>
-</html>
-
-<html>
-<body>
-<!--StartFragment-->
+## SUSTAINIBILITY MODULE(RECYCLED)
 
 Sl.no | Consumable | length | breadth | Thickness | Volume | Weight | Quantity | Total Volume | Total Weight | Unit embedded energy | Total embedded energy
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
